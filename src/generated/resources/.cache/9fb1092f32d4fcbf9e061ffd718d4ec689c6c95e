@@ -1,0 +1,13 @@
+// 1.21	2025-03-02T14:38:13.068179	Recipes
+7b29fd786015bdb86dc6d75034e6888a83b76da4 data/minecraft/advancement/recipes/food/sussymodchips_from_smelting.json
+256b0b6281f18601ea29ac693994471e0dc6235a data/minecraft/recipe/sussymodchips_from_smelting.json
+9490963d101290fee7553006fc257d7e6e4b64aa data/sussymod/advancement/recipes/building_blocks/moew_block.json
+f1788f29ff78ac8eea21fa57e762d712aef0d336 data/sussymod/advancement/recipes/combat/el_primo.json
+96e62b0a5e7369f048064bd00c3aeb8446db3e51 data/sussymod/advancement/recipes/misc/amogus.json
+891697d0dd54037896e5418d825728a31715911c data/sussymod/advancement/recipes/misc/amogus_from_moew_block.json
+987d593ae421f53d5ddfb80891a6531c3a1341ec data/sussymod/advancement/recipes/redstone/magic_block.json
+7dbd55bea550b4985b0f89db034c2ffe37bf9de4 data/sussymod/recipe/amogus.json
+60f8c8b268232eb7cb6ffaaba08d61a880d7e092 data/sussymod/recipe/amogus_from_moew_block.json
+565e00217eff817fac7c7d47f7032e7068229996 data/sussymod/recipe/el_primo.json
+bdf279c60ab3cadad102b7c2c4161aee63efabb7 data/sussymod/recipe/magic_block.json
+f1256d53039b55a4bfabc37154d934b48921c171 data/sussymod/recipe/moew_block.json

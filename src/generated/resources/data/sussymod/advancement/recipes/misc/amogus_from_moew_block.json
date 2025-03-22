@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_moew_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sussymod:moew_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sussymod:amogus_from_moew_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_moew_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sussymod:amogus_from_moew_block"
+    ]
+  }
+}
