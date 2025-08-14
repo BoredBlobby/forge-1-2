@@ -1,0 +1,14 @@
+{
+  "tralalero_tralala_sound": {
+    "subtitle": "sounds.sussymod.tralalero_tralala_sound",
+    "sounds": [
+      "sussymod:tralalero_tralala_sound"
+    ]
+  },
+  "tralalero_tralala_death": {
+    "subtitle": "sounds.sussymod.tralalero_tralala_death",
+    "sounds": [
+      "sussymod:tralalero_tralala_death"
+    ]
+  }
+}

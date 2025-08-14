@@ -6,12 +6,16 @@
   "item.sussymod.radiation_staff": "Radiation Staff",
   "item.sussymod.el_primo": "EL PRIMOOOOOOO",
   "item.sussymod.chips": "Chips",
+  "block.sussymod.chair_block": "Chair",
 
+  "item.sussymod.tralalero_tralala_spawn_egg":"Tralalero Tralala Spawn Egg",
   "item.sussymod.triceratops_spawn_egg": "Triceratops Spawn Egg",
   "item.sussymod.carl_spawn_egg": "Carl Spawn Egg",
   "item.sussymod.infected_spawn_egg": "Infected Spawn Egg",
+  "item.sussymod.red_panda_spawn_egg": "Red Panda Spawn Egg",
 
   "entity.sussymod.triceratops": "Triceratops",
   "entity.sussymod.carl": "Carl",
-  "entity.sussymod.infected": "Infected"
+  "entity.sussymod.infected": "Infected",
+  "entity.sussymod.red_panda": "Red Panda"
 }

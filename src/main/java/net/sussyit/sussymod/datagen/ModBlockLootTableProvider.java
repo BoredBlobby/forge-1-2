@@ -23,6 +23,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     protected void generate() {
         dropSelf(ModBlocks.MAGIC_BLOCK.get());
         dropSelf(ModBlocks.MOEW_BLOCK.get());
+        dropSelf(ModBlocks.CHAIR.get());
     }
 
 

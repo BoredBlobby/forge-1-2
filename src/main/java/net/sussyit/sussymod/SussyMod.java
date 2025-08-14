@@ -18,10 +18,11 @@ import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.sussyit.sussymod.block.ModBlocks;
 import net.sussyit.sussymod.entity.ModEntities;
-import net.sussyit.sussymod.entity.client.CarlRenderer;
-import net.sussyit.sussymod.entity.client.InfectedRenderer;
-import net.sussyit.sussymod.entity.client.TriceratopsRenderer;
+import net.sussyit.sussymod.entity.client.*;
+import net.sussyit.sussymod.entity.client.ghasts.DepressedGhastRenderer;
+import net.sussyit.sussymod.events.MobDeathHandler;
 import net.sussyit.sussymod.item.ModItems;
+import net.sussyit.sussymod.sound.ModSounds;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/mods.toml file
@@ -42,6 +43,11 @@ public class SussyMod {
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModEntities.register(modEventBus);
+
+        ModSounds.register(modEventBus);
+
+        MinecraftForge.EVENT_BUS.register(MobDeathHandler.class);
+
 
 
 
@@ -78,6 +84,12 @@ public class SussyMod {
             event.accept(ModItems.TRICERATOPS_SPAWN_EGG);
             event.accept(ModItems.CARL_SPAWN_EGG);
             event.accept(ModItems.INFECTED_SPAWN_EGG);
+            event.accept(ModItems.DEPRESSED_GHAST_SPAWN_EGG);
+            event.accept(ModItems.TRALALERO_TRALALA_SPAWN_EGG);
+            event.accept(ModItems.RED_PANDA_SPAWN_EGG);
+        }
+        if(event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+            event.accept(ModBlocks.CHAIR);
         }
         if(event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
             event.accept(ModItems.CHIPS);
@@ -98,6 +110,11 @@ public class SussyMod {
             EntityRenderers.register(ModEntities.INFECTED.get(), InfectedRenderer::new);
             EntityRenderers.register(ModEntities.TRICERATOPS.get(), TriceratopsRenderer::new);
             EntityRenderers.register(ModEntities.CARL.get(), CarlRenderer::new);
+            EntityRenderers.register(ModEntities.DEPRESSED_GHAST.get(), DepressedGhastRenderer::new);
+            EntityRenderers.register(ModEntities.TRALALERO_TRALALA.get(), TralaleroTralalaRenderer::new);
+            EntityRenderers.register(ModEntities.RED_PANDA.get(), RedPandaRenderer::new);
+            EntityRenderers.register(ModEntities.CHAIR.get(), ChairRenderer::new);
+
         }
     }
 }

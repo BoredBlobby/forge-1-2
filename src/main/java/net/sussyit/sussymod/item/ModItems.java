@@ -40,6 +40,15 @@ public class ModItems {
     public static final RegistryObject<Item> INFECTED_SPAWN_EGG = ITEMS.register("infected_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.INFECTED, 0xffceb4, 0xdac741, new Item.Properties()));
 
+    public static final RegistryObject<Item> DEPRESSED_GHAST_SPAWN_EGG = ITEMS.register("depressed_ghast_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.DEPRESSED_GHAST, 0xf0f0f0, 0x232323, new Item.Properties()));
+
+    public static final RegistryObject<Item> TRALALERO_TRALALA_SPAWN_EGG = ITEMS.register("tralalero_tralala_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.TRALALERO_TRALALA, 0xf0f0f0, 0x232323, new Item.Properties()));
+
+    public static final RegistryObject<Item> RED_PANDA_SPAWN_EGG = ITEMS.register("red_panda_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.RED_PANDA, 0xFFFFFF, 0xFFFFFF, new Item.Properties()));
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

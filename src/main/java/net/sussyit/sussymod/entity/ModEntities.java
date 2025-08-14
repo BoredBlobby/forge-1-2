@@ -7,9 +7,9 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.sussyit.sussymod.SussyMod;
-import net.sussyit.sussymod.entity.custom.CarlEntity;
-import net.sussyit.sussymod.entity.custom.InfectedEntity;
-import net.sussyit.sussymod.entity.custom.TriceratopsEntity;
+import net.sussyit.sussymod.entity.custom.*;
+import net.sussyit.sussymod.entity.custom.ghasts.DepressedGhastEntity;
+import net.sussyit.sussymod.entity.custom.RedPandaEntity;
 
 public class ModEntities {
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
@@ -26,6 +26,22 @@ public class ModEntities {
     public static final RegistryObject<EntityType<InfectedEntity>> INFECTED =
             ENTITY_TYPES.register("infected", () -> EntityType.Builder.of(InfectedEntity::new, MobCategory.MONSTER)
                     .sized(0.6f, 1.95f).build("infected"));
+
+    public static final RegistryObject<EntityType<DepressedGhastEntity>> DEPRESSED_GHAST =
+            ENTITY_TYPES.register("depressed_ghast", () -> EntityType.Builder.of(DepressedGhastEntity::new, MobCategory.MONSTER)
+                    .sized(3.5f, 3.5f).build("depressed_ghast"));
+
+    public static final RegistryObject<EntityType<TralaleroTralalaEntity>> TRALALERO_TRALALA =
+            ENTITY_TYPES.register("tralalero_tralala",   () -> EntityType.Builder.of(TralaleroTralalaEntity::new, MobCategory.CREATURE)
+                    .sized(2f,2f).build("tralalero_tralala"));
+
+    public static final RegistryObject<EntityType<RedPandaEntity>> RED_PANDA =
+            ENTITY_TYPES.register("red_panda",   () -> EntityType.Builder.of(RedPandaEntity::new, MobCategory.CREATURE)
+                    .sized(0.6f,0.9f).build("red_panda"));
+
+    public static final RegistryObject<EntityType<ChairEntity>> CHAIR =
+            ENTITY_TYPES.register("chair_entity", () -> EntityType.Builder.of(ChairEntity::new, MobCategory.MISC)
+                    .sized(0.5f, 0.5f).build("chair_entity"));
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);

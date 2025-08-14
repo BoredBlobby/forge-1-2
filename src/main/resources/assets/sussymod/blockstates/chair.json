@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "sussymod:block/chair"
+    },
+    "facing=south": {
+      "model": "sussymod:block/chair",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "sussymod:block/chair",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "sussymod:block/chair",
+      "y": 270
+    }
+  }
+}
